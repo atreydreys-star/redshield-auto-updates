@@ -1,9 +1,9 @@
 {
   "package": "ru.vlad.redshieldauto",
-  "versionCode": 24,
-  "versionName": "0.11.2",
-  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.2.apk",
-  "sha256": "a03d589ca82567ddaa16c506aa6ee93e1e067aebb51f40ae4a47002f7b0e0308",
-  "bytes": 746477,
-  "notes": "Один телефон может одновременно раздавать VPN двум устройствам с помощником. Подтверди каждое на раздающем телефоне. Приёмники с версией 0.11.1 совместимы.\n"
+  "versionCode": 26,
+  "versionName": "0.11.4",
+  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.4.apk",
+  "sha256": "2c5a8540951ee99bf1249b09eae3d7ef82c967c121442fa02af0c0edbd2a3400",
+  "bytes": 750573,
+  "notes": "Если на мобильной сети Red Shield остался на обычной стране, помощник автоматически пробует другие выбранные обходы. На экране видны фактическая локация из уведомления и последний мобильный обход с проверенным ответом. Включает исправление смены Wi-Fi на приёмнике из 0.11.3.\n"
 }

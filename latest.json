@@ -1,9 +1,9 @@
 {
   "package": "ru.vlad.redshieldauto",
-  "versionCode": 26,
-  "versionName": "0.11.4",
-  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.4.apk",
-  "sha256": "2c5a8540951ee99bf1249b09eae3d7ef82c967c121442fa02af0c0edbd2a3400",
+  "versionCode": 27,
+  "versionName": "0.11.5",
+  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.5.apk",
+  "sha256": "25a9f45d6e3a1295b0aca78c4b69a501de7b018649f5eb4943d9f92f309a2afa",
   "bytes": 750573,
-  "notes": "Если на мобильной сети Red Shield остался на обычной стране, помощник автоматически пробует другие выбранные обходы. На экране видны фактическая локация из уведомления и последний мобильный обход с проверенным ответом. Включает исправление смены Wi-Fi на приёмнике из 0.11.3.\n"
+  "notes": "Wi-Fi по необходимости: после отключения Red Shield помощник ждёт перехода телефона на Wi-Fi и перепроверяет единичный сбой. Ответы YouTube и Discord подтверждают прямой доступ даже при недоступности контрольного адреса. Причину возврата VPN теперь видно в журнале.\n"
 }

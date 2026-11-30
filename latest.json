@@ -1,9 +1,9 @@
 {
   "package": "ru.vlad.redshieldauto",
-  "versionCode": 27,
-  "versionName": "0.11.5",
-  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.5.apk",
-  "sha256": "25a9f45d6e3a1295b0aca78c4b69a501de7b018649f5eb4943d9f92f309a2afa",
-  "bytes": 750573,
-  "notes": "Wi-Fi по необходимости: после отключения Red Shield помощник ждёт перехода телефона на Wi-Fi и перепроверяет единичный сбой. Ответы YouTube и Discord подтверждают прямой доступ даже при недоступности контрольного адреса. Причину возврата VPN теперь видно в журнале.\n"
+  "versionCode": 28,
+  "versionName": "0.11.6",
+  "apkUrl": "https://raw.githubusercontent.com/atreydreys-star/redshield-auto-updates/main/RedShield-Auto-0.11.6.apk",
+  "sha256": "ab6f2aef0cc3d628aae39fec146143697d9acd5731d4e1f10468eaac4bb6ff6f",
+  "bytes": 754669,
+  "notes": "Если на мобильной сети остаётся обычная страна, помощник прекращает повторять команды виджета по кругу. В «Локации → Выбор через экран Red Shield» можно включить запасной способ: на разблокированном телефоне помощник откроет список Red Shield 5.0.2 и нажмёт нужный обход. Работу соединения по-прежнему проверяем отдельно.\n"
 }
